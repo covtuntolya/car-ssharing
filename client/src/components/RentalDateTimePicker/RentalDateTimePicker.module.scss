@@ -1,0 +1,21 @@
+
+.dtPicker {
+    padding: 30px 30px;
+    display: flex;
+    justify-content: space-between;
+    // align-items: center; /* добавь это */
+}
+
+.button {
+    // display: flex;
+    width: calc(100% - 100px);  
+    height: 40px;
+    border-radius: 6px;
+    background-color: rgb(0, 119, 255);
+    color: white;
+    font-size: 20px;
+
+    &:hover {
+       background-color: rgb(4, 109, 228); 
+    }
+}

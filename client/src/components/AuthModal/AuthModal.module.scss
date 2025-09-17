@@ -1,0 +1,21 @@
+.closeButton {
+    position: absolute;
+    top: 0px;
+    right: -45px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.close {
+    font-size: 22px;
+    color: white;
+    display: inline-block;
+    transition: transform 0.3s ease-in-out;
+    transform-origin: center;
+
+    &:hover {
+        transform: scale(1.2); // увеличение на 20%
+    }
+}

@@ -1,0 +1,19 @@
+#root {
+
+  --blue-color: #224a8a;
+
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+body {
+    margin-top: 130px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.container {
+   width: calc(100vw - 200px);
+}

@@ -1,0 +1,129 @@
+.contacts {
+    background-color: #f9f9f9;
+}
+
+.menu {
+    // margin-top: 150px;
+    background-color: #212745;
+    width: 100vw;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 200px;
+    
+}
+
+.link_menu {
+    width: 370px;
+    height: 50px;background-color: #3c415b;
+    border-radius: 8px;
+    color: #acb1e5;
+    font-size: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease-in-out;
+  &:hover {
+    color:#6a70b3
+  }
+}
+
+.menu_info {
+    margin: 50px 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 200px;
+    
+}
+
+.info {
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.75);
+    -moz-box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.5);
+    cursor: pointer;
+    width: 400px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;  /* по горизонтали */
+    justify-content: center;
+    align-items: start;  
+    padding: auto ;
+    padding-left: 80px;
+    font-size: 22px;
+    line-height: 40px;
+    position: relative;
+    transition: background-color 0.3s ease-in-out;
+    transition: color 0.3s ease-in-out;
+
+    h3 {
+    font-weight: 500;
+    }
+    
+    svg {
+    stroke: #4263f5ff;
+    fill: none;
+    transition: stroke 0.3s, fill 0.3s;
+    position: absolute;
+    left: 40px;
+    top: 80px;
+  }
+
+  &:hover svg {
+    stroke: white; // любой цвет при наведении
+    // fill: white;   // или оставить fill: none, если не нужен
+  }
+
+    &:hover {
+        background-color: #252d7d;
+        color: white;
+    }
+}
+h3 {
+    font-weight: 500;
+}
+
+
+.container {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  text-align: left;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #1a1a1a;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  color: #2d2dff;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+}
+
+hr {
+  margin: 2rem 0;
+  border: none;
+  border-top: 1px solid #ccc;
+}
